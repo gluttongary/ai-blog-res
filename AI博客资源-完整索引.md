@@ -78,6 +78,7 @@
 | 阿里云 | 阿里云AI博客 | https://developer.aliyun.com/group/ai | 通义系列、云原生AI | 云端AI服务与通义系列模型 | 云端AI开发者、企业AI应用者 | 通义千问、PAI平台、云原生AI |
 | 腾讯AI Lab | 腾讯AI Lab | https://ai.tencent.com/ailab/zh/index | 游戏AI、多模态、NLP | 游戏AI与多模态研究 | 游戏AI研究者、多模态开发者 | 游戏AI、混元模型、多模态 |
 | 百度AI | 百度AI博客 | https://ai.baidu.com/forum/topic/list/168 | 文心系列、产业应用 | 文心大模型与产业AI应用 | 产业AI开发者、中文NLP研究者 | 文心一言、飞桨框架、产业AI |
+| PingCode | PingCode AI Content Center | https://news.pingcode.ai/ | 面向产品与研发团队的多模型AI编码工具 | 为团队了解AI编码助手与产品研发协作提供实践参考 | 产品经理、研发团队、AI应用工程师 | AI编码工具、多模型协作、软件研发工作流 |
 | 商汤科技 | 商汤AI博客 | https://www.sensetime.com/cn/news-detail | 计算机视觉、具身智能 | 视觉AI与具身智能领军者 | 视觉AI研究者、机器人开发者 | 计算机视觉、具身智能、自动驾驶 |
 | 旷视科技 | 旷视研究院 | https://research.megvii.com | 计算机视觉、检测识别 | 视觉检测与识别技术 | 视觉算法工程师、检测识别研究者 | 目标检测、人脸识别、视觉算法 |
 
